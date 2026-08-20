@@ -1,3 +1,5 @@
+
+
 FalcoCS是一个用于管理云原生运行时安全项目[Falco](https://github.com/falcosecurity/falco)的系统。用于健康检测、规则更新、资源监控以及falco安装与更新
 <br>
 <br>
@@ -53,7 +55,7 @@ http://server-ip:port/login
 ## 资产配置
 在server/conf/resources.yaml配置资产
 name表示集群名称
-ip表示集群中节点Ip
+IP表示集群中节点Ip
 
 
 ## Client配置
@@ -67,6 +69,3 @@ server/libs/constants.go配置
 2. 设备状态（已完成）
 3. 在线启动/关闭/重启falco (已完成)
 4. 前后端分离（计划中）
-
-
-
